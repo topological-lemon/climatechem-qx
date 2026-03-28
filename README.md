@@ -58,7 +58,7 @@ Then open `ClimateChem_QX_MACE_Foundation_Model.ipynb` in Jupyter.
   title={ClimateChem-QX: Quantum-Accurate AI for Climate Catalyst Discovery},
   author={May, Jacinta and De Matteis, Nicolas},
   year={2026},
-  doi={10.5281/zenodo.XXXXXXX}
+  doi={10.5281/zenodo.19285309}
 }
 ```
 
